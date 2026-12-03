@@ -33,18 +33,33 @@ void count_zeros() {
     (void)zeros;
 }
 
+void average_values() {
+    int values[3] = {12, 18, 24};
+    int total = values[0] + values[1] + values[2];
+    int average = total / 3;
+    (void)average;
+}
+
+void square_value() {
+    int x = 12;
+    int square = x * x;
+    (void)square;
+}
+
 extern "C" int mellow_orbit();
-extern "C" void lunar_canyon();
-extern "C" void calm_canyon();
-extern "C" void subtle_thicket();
+extern "C" void noble_ripple();
+extern "C" void clever_prism();
+extern "C" void swift_marble();
 
 int main() {
     divisor_count();
     center_digit();
     shift_right();
     count_zeros();
-    lunar_canyon();
-    calm_canyon();
-    subtle_thicket();
+    average_values();
+    square_value();
+    noble_ripple();
+    clever_prism();
+    swift_marble();
     return mellow_orbit();
 }
