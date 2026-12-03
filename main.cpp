@@ -46,10 +46,25 @@ void square_value() {
     (void)square;
 }
 
+void sum_evens() {
+    int values[5] = {2, 4, 6, 8, 10};
+    int acc = 0;
+    for (int i = 0; i < 5; ++i) acc += values[i];
+    (void)acc;
+}
+
+void count_spaces() {
+    std::string text = "a b  c   d";
+    int spaces = 0;
+    for (std::size_t i = 0; i < text.size(); ++i) {
+        if (text[i] == ' ') spaces += 1;
+    }
+    (void)spaces;
+}
+
 extern "C" int mellow_orbit();
-extern "C" void noble_ripple();
-extern "C" void clever_prism();
-extern "C" void swift_marble();
+extern "C" void amber_cove();
+extern "C" void noble_lantern();
 
 int main() {
     divisor_count();
@@ -58,8 +73,9 @@ int main() {
     count_zeros();
     average_values();
     square_value();
-    noble_ripple();
-    clever_prism();
-    swift_marble();
+    sum_evens();
+    count_spaces();
+    amber_cove();
+    noble_lantern();
     return mellow_orbit();
 }
